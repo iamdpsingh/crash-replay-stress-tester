@@ -19,6 +19,7 @@ LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
+crash-replay-stress-tester-workspace = "crash_replay_stress_tester.workspace:main"
 crash-replay-stress-tester = "crash_replay_stress_tester.boundary:main"
 
 [dependency-groups]
