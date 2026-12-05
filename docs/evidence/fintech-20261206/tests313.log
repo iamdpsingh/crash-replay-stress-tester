@@ -1,0 +1,16 @@
+.................................................................        [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                          Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------------
+src/crash_replay_stress_tester/__init__.py        1      0   100%
+src/crash_replay_stress_tester/__main__.py        2      2     0%   1-3
+src/crash_replay_stress_tester/boundary.py      184      7    96%   33-34, 47, 56, 81, 181, 280
+src/crash_replay_stress_tester/engine.py         69      2    97%   61, 64
+src/crash_replay_stress_tester/workspace.py     332     27    92%   67, 97, 100, 125, 213, 237, 241, 255, 258-260, 262, 277, 307, 321, 324-352, 505, 507, 527
+---------------------------------------------------------------------------
+TOTAL                                           588     38    94%
+Coverage JSON written to file .local/fintech-coverage313.json
+Required test coverage of 90% reached. Total coverage: 93.54%
+65 passed in 1.26s
