@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "arthaventure-crash-replay-stress-tester"
+name = "crash-replay-stress-tester"
 version = "0.1.0"
 description = "Crash Replay Stress-Tester: independent auditable research core"
 requires-python = ">=3.12,<3.15"
@@ -13,18 +13,19 @@ authors = [{name = "Dhruv Pratap Singh"}]
 dependencies = ["pydantic>=2.12,<3"]
 
 [project.urls]
+Repository = "https://github.com/iamdpsingh/crash-replay-stress-tester"
 Context = "https://github.com/iamdpsingh/financial-platform-context"
 LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
-arthaventure-crash-replay-stress-tester = "av_crash_replay_stress_tester.boundary:main"
+crash-replay-stress-tester = "crash_replay_stress_tester.boundary:main"
 
 [dependency-groups]
 dev = ["pytest>=8.3,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1", "hatchling>=1.27,<2", "jsonschema>=4.23,<5", "pip-audit>=2.9,<3"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/av_crash_replay_stress_tester"]
+packages = ["src/crash_replay_stress_tester"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

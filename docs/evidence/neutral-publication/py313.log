@@ -1,0 +1,11 @@
+...........................................                              [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Coverage JSON written to file .local/rename-coverage313.json
+Required test coverage of 90% reached. Total coverage: 96.06%
+43 passed in 1.20s
+Using CPython 3.12.12 interpreter at: /opt/homebrew/opt/python@3.12/bin/python3.12
+Removed virtual environment at: /Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/py313/crash-replay-stress-tester
+Creating virtual environment at: /Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/py313/crash-replay-stress-tester
+Installed 49 packages in 281ms

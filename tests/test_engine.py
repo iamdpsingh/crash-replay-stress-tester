@@ -4,7 +4,7 @@ from decimal import Decimal
 
 import pytest
 
-from av_crash_replay_stress_tester.boundary import digest, execute
+from crash_replay_stress_tester.boundary import digest, execute
 
 
 def calculate(sample, policy):

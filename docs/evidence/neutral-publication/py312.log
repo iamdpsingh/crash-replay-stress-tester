@@ -1,0 +1,15 @@
+...........................................                              [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Name                                         Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------
+src/crash_replay_stress_tester/__init__.py       1      0   100%
+src/crash_replay_stress_tester/__main__.py       2      2     0%   1-3
+src/crash_replay_stress_tester/boundary.py     182      6    97%   33-34, 47, 56, 81, 278
+src/crash_replay_stress_tester/engine.py        69      2    97%   61, 64
+--------------------------------------------------------------------------
+TOTAL                                          254     10    96%
+Coverage JSON written to file .local/rename-coverage312.json
+Required test coverage of 90% reached. Total coverage: 96.06%
+43 passed in 1.15s
