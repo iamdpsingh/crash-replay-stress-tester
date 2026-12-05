@@ -1,0 +1,46 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "weights": {
+      "maxProperties": 50,
+      "minProperties": 1,
+      "patternProperties": {
+        "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$": {
+          "ge": 0,
+          "le": 1,
+          "type": "string"
+        }
+      },
+      "propertyNames": {
+        "maxLength": 120,
+        "minLength": 1
+      },
+      "title": "Weights",
+      "type": "object"
+    },
+    "capital": {
+      "gt": 0,
+      "title": "Capital",
+      "type": "string"
+    },
+    "currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "initial_cost_bps": {
+      "ge": 0,
+      "lt": 10000,
+      "title": "Initial Cost Bps",
+      "type": "string"
+    }
+  },
+  "required": [
+    "weights",
+    "capital",
+    "currency",
+    "initial_cost_bps"
+  ],
+  "title": "Options",
+  "type": "object"
+}

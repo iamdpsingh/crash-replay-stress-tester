@@ -1,0 +1,61 @@
+{
+  "$defs": {
+    "Close": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "title": "Date",
+          "type": "string"
+        },
+        "price": {
+          "gt": 0,
+          "title": "Price",
+          "type": "string"
+        }
+      },
+      "required": [
+        "date",
+        "price"
+      ],
+      "title": "Close",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "instrument": {
+      "maxLength": 120,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+      "title": "Instrument",
+      "type": "string"
+    },
+    "currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "adjustment": {
+      "const": "split_dividend_adjusted",
+      "title": "Adjustment",
+      "type": "string"
+    },
+    "closes": {
+      "items": {
+        "$ref": "#/$defs/Close"
+      },
+      "maxItems": 10000,
+      "minItems": 2,
+      "title": "Closes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "instrument",
+    "currency",
+    "adjustment",
+    "closes"
+  ],
+  "title": "History",
+  "type": "object"
+}
