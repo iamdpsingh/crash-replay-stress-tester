@@ -1,0 +1,89 @@
+{
+  "schema_version": "mdp-request-v1",
+  "dataset_id": "synthetic-v1",
+  "as_of": "2026-12-01T00:00:00Z",
+  "knowledge_mode": "SYSTEM_KNOWN",
+  "records": [
+    {
+      "source_id": "synthetic-1",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "954269b539f2aa8ea00200f5b972f17b40d2a64278a9a6e41b08a42ebfe75903",
+      "payload": {
+        "instrument": "PORTFOLIO",
+        "currency": "USD",
+        "adjustment": "split_dividend_adjusted",
+        "closes": [
+          {
+            "date": "2026-01-01",
+            "price": "100"
+          },
+          {
+            "date": "2026-01-02",
+            "price": "120"
+          },
+          {
+            "date": "2026-01-03",
+            "price": "90"
+          },
+          {
+            "date": "2026-01-04",
+            "price": "108"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "synthetic-benchmark",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "ab70578675a4fc3a987b92870ece825b9ef9aba05c0e343889a64cc0362e1a08",
+      "payload": {
+        "instrument": "BENCH",
+        "currency": "USD",
+        "adjustment": "split_dividend_adjusted",
+        "closes": [
+          {
+            "date": "2026-01-01",
+            "price": "200"
+          },
+          {
+            "date": "2026-01-02",
+            "price": "230"
+          },
+          {
+            "date": "2026-01-03",
+            "price": "180"
+          },
+          {
+            "date": "2026-01-04",
+            "price": "210"
+          }
+        ]
+      }
+    }
+  ],
+  "options": {
+    "weights": {
+      "PORTFOLIO": "1"
+    },
+    "capital": "100",
+    "currency": "USD",
+    "initial_cost_bps": "0",
+    "comparison": {
+      "calendar_id": "synthetic",
+      "benchmark": "BENCH",
+      "benchmark_initial_cost_bps": "100",
+      "sessions": [
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-04"
+      ]
+    }
+  }
+}

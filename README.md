@@ -60,3 +60,13 @@ The repository, installable distribution, CLI and Python module use neutral name
 ## Durable private runs
 
 Formal platform component **87**; alias MDP-04. [Workspace guide](docs/WORKSPACE.md) covers private run history, actor-bound idempotency, integrity verification, retention/purge and signed backup/restore. [Current acceptance and remaining work](docs/FINTECH_ACCEPTANCE.md) distinguishes passing local checks from full-product qualification.
+
+## Compare a stress path with a benchmark
+
+```sh
+uv run --locked python -m crash_replay_stress_tester.benchmark --file examples/benchmark-request.json --policy examples/benchmark-policy.json --principal researcher
+```
+
+Set a named session calendar with the complete ordered session list, a separate benchmark identifier and its entry cost in basis points under `options.comparison`. Every admitted adjusted history must contain exactly those dates within the window. A date missing from all histories still fails. The example is synthetic. The tool validates alignment to the supplied calendar and cannot authenticate an exchange calendar or price adjustment method.
+
+The output includes both buy-and-hold paths, separate entry costs, common currency, the arithmetic return difference and the period-by-period wealth ratio minus one. It also includes the calendar, evidence and result hashes. Do not add dividends to already adjusted prices. Use the same declared currency and return basis on all histories. Real historical coverage, ongoing costs, FX and related corporate action controls require their own inputs and validation.
